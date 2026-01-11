@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>নাহিদ আল আসাদ পিয়াস | কাব্যগ্রন্থ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@300;400;600;700&family=Noto+Serif+Bengali:wght@400;600;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              poetic: {
+                paper: '#F2EDE4', // Moody Vintage Paper
+                ink: '#121417',    // Deep Ink
+                stone: '#636E72',  // Muted Slate
+                clay: '#7B3F00',   // Deep Burnt Orange/Clay
+                gold: '#996515',   // Antique Gold
+              }
+            },
+            fontFamily: {
+              sans: ['Anek Bangla', 'sans-serif'],
+              serif: ['Noto Serif Bengali', 'serif'],
+              display: ['Playfair Display', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        -webkit-tap-highlight-color: transparent;
+        background-color: #F2EDE4;
+        color: #121417;
+      }
+      ::selection {
+        background-color: #7B3F00;
+        color: #F2EDE4;
+      }
+      /* STRICT: No italics for Bengali or any major text */
+      * {
+        font-style: normal !important;
+      }
+      .poem-text {
+        font-feature-settings: "onum" 1, "pnum" 1;
+      }
+      .highlight-bold {
+        font-weight: 700;
+        color: #7B3F00;
+      }
+      /* Custom Scrollbar for a classic feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #F2EDE4;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #7B3F00;
+        border-radius: 10px;
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.12.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="transition-colors duration-300">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
